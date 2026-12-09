@@ -35,6 +35,7 @@
     typst
     grafana-loki
     awscli2
+    antigravity-cli
   ];
 
   programs.btop.enable = true;
